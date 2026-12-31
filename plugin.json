@@ -2,7 +2,7 @@
   "id": "x.better.ui",
   "name": "Better UI",
   "main": "main.js",
-  "version": "1.12.5",
+  "version": "1.12.6",
   "readme": "readme.md",
   "icon": "icon.png",
   "license": "MIT",
@@ -19,5 +19,12 @@
   "author": {
     "name": "overskul",
     "github": "overskul"
-  }
+  },
+  "contributors": [
+    {
+      "name": "Puffs",
+      "github": "NanduBit",
+      "role": "Contributor"
+    }
+  ]
 }

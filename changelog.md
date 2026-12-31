@@ -1,26 +1,24 @@
-# v1.11.3
+v1.12.6
 
-## What's Changed
+What's Changed
 
-### Fixes
-* Readme: api documentation link by @igorantonow314 in https://github.com/overskul/better-ui/pull/9
+Fixes
+
 * Style:
-  * Plugin list settings width.
-  * Plugin list settings padding from `0.8` to `0.75`.
-  * Plugin list tile version padding in worng selector.
-  * App settings List padding from `1` to `0.75` to match plugin list.
-  * Move `open-file-list` to separate file for better readability and style structure.
-  * Sidebar apps broken size in newer Acode updates.
-  * New default options doesn't included in config file.
-  * Search result height when choose a filter.
+  * Fixed Acode app settings layout issues.
+  * Fixed settings cards with insufficient height.
+  * Fixed description text overflow and wrapping.
+  * Fixed overlapping settings items and section headings.
+  * Improved spacing and padding between settings options.
+  * Improved settings layout responsiveness on smaller screens.
+  * Fixed vertical alignment of settings icons, titles, descriptions, and navigation arrows.
 
-## Features
+Improvements
+
 * Style:
-  * New background for app settings option `reset default settings`.
-  * New handler system for style propertys.
-  * New style property `customPageLoader`.
+  * Improved native Acode settings UI compatibility.
+  * Improved layout consistency across settings sections.
+  * Improved handling of multiline settings descriptions.
+  * Refined settings card sizing and spacing.
 
-## New Contributors
-* @igorantonow314 made their first contribution in https://github.com/overskul/better-ui/pull/9
-
-**Full Changelog**: https://github.com/overskul/better-ui/compare/v1.10.2...v1.11.3
+Full Changelog: https://github.com/NanduBit/better-ui/compare/v1.12.5...v1.12.6
