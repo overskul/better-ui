@@ -91,6 +91,11 @@ $sidebar-app-border-radius: 0.5rem;
 
     }
 
+    // Plugin-contributed app icons keep their original square corners
+    .icon:not([data-id="files"]):not([data-id="searchInFiles"]):not([data-id="extensions"]):not([data-id="notification"]):not(.favorite) {
+      border-radius: 0;
+    }
+
     .avatar {
       border: 1px solid var(--border-color);
     }
@@ -241,7 +246,7 @@ $sidebar-app-border-radius: 0.5rem;
               &:first-child {  
                 margin-left: 0;  
                 background-size: 100% !important;  
-                border-radius: 1rem;  
+                border-radius: 0;  
               }  
             }  
       
@@ -341,7 +346,7 @@ $sidebar-app-border-radius: 0.5rem;
             &:first-child {  
               margin-left: 0;  
               background-size: 100% !important;  
-              border-radius: 1rem;  
+              border-radius: 0;  
             }  
           }  
     
