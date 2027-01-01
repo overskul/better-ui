@@ -51,3 +51,8 @@ This plugin is under [MIT License](./LICENSE).
 
 ## Plugin API 📍
 **The plugin comes with a powerful API, making it easy for users and developers to integrate and customize.** For detailed instructions and examples, check out the [documentation here](./documentation.md).
+
+---
+
+[![Better UI plugin card](https://acodeapi.vercel.app/card/x.better.ui?type=terminal)](https://acode.app/plugin/x.better.ui)
+
